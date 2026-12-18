@@ -1,0 +1,163 @@
+[
+  {
+    "name": "citi-careers",
+    "url": "https://jobs.citi.com/",
+    "status": 200,
+    "final_url": "https://jobs.citi.com/",
+    "bytes": 40521
+  },
+  {
+    "name": "citi-role",
+    "url": "https://jobs.citi.com/job/chennai/senior-applications-developer-java-and-python/287/104712472096",
+    "status": 200,
+    "final_url": "https://jobs.citi.com/job/chennai/senior-applications-developer-java-and-python/287/104712472096",
+    "bytes": 60529
+  },
+  {
+    "name": "citi-apply",
+    "url": "https://citi.wd5.myworkdayjobs.com/2/job/DLF-CYBERCITY-12B/Senior-Applications-Developer--Java-and-Python_261014453/apply",
+    "status": 200,
+    "final_url": "https://citi.wd5.myworkdayjobs.com/2/job/DLF-CYBERCITY-12B/Senior-Applications-Developer--Java-and-Python_261014453/apply",
+    "bytes": 16158
+  },
+  {
+    "name": "citi-api",
+    "url": "https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/job/DLF-CYBERCITY-12B/Senior-Applications-Developer--Java-and-Python_261014453",
+    "status": 200,
+    "final_url": "https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/job/DLF-CYBERCITY-12B/Senior-Applications-Developer--Java-and-Python_261014453",
+    "bytes": 14702
+  },
+  {
+    "name": "pdi-careers",
+    "url": "https://jobs.lever.co/pditechnologies/",
+    "status": 200,
+    "final_url": "https://jobs.lever.co/pditechnologies/",
+    "bytes": 745402
+  },
+  {
+    "name": "pdi-ai-apply",
+    "url": "https://jobs.lever.co/pditechnologies/5803b1bb-43da-4816-84ae-3cdbce98f7ec/apply",
+    "status": 200,
+    "final_url": "https://jobs.lever.co/pditechnologies/5803b1bb-43da-4816-84ae-3cdbce98f7ec/apply",
+    "bytes": 731386
+  },
+  {
+    "name": "pdi-data-apply",
+    "url": "https://jobs.lever.co/pditechnologies/248acada-78c7-4ec2-b802-5e66135a92bc/apply",
+    "status": 200,
+    "final_url": "https://jobs.lever.co/pditechnologies/248acada-78c7-4ec2-b802-5e66135a92bc/apply",
+    "bytes": 730696
+  },
+  {
+    "name": "pdi-test-apply",
+    "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f/apply",
+    "status": 200,
+    "final_url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f/apply",
+    "bytes": 730726
+  },
+  {
+    "name": "pdi-swe-apply",
+    "url": "https://jobs.lever.co/pditechnologies/94f1a81f-c50e-4055-80a6-5767d6a303b7/apply",
+    "status": 200,
+    "final_url": "https://jobs.lever.co/pditechnologies/94f1a81f-c50e-4055-80a6-5767d6a303b7/apply",
+    "bytes": 730710
+  },
+  {
+    "name": "pdi-business-apply",
+    "url": "https://jobs.lever.co/pditechnologies/f6fd4f88-eaea-4fba-a033-187ce2d529a3/apply",
+    "status": 200,
+    "final_url": "https://jobs.lever.co/pditechnologies/f6fd4f88-eaea-4fba-a033-187ce2d529a3/apply",
+    "bytes": 730789
+  },
+  {
+    "name": "five9-careers",
+    "url": "https://www.five9.com/about/careers",
+    "status": 200,
+    "final_url": "https://www.five9.com/company/careers",
+    "bytes": 293231
+  },
+  {
+    "name": "five9-role",
+    "url": "https://www.five9.com/about/careers/job-detail?gh_jid=6291110004",
+    "status": 200,
+    "final_url": "https://www.five9.com/about/careers/job-detail?gh_jid=6291110004",
+    "bytes": 283655
+  },
+  {
+    "name": "niq-careers",
+    "url": "https://nielseniq.com/global/en/careers/",
+    "status": 200,
+    "final_url": "https://nielseniq.com/global/en/careers/",
+    "bytes": 586557
+  },
+  {
+    "name": "niq-role",
+    "url": "https://jobs.smartrecruiters.com/NielsenIQ/0339a401-4766-4d37-b1c1-5a46513fe54a",
+    "status": 200,
+    "final_url": "https://jobs.smartrecruiters.com/NielsenIQ/0339a401-4766-4d37-b1c1-5a46513fe54a",
+    "bytes": 118274
+  },
+  {
+    "name": "paypal-careers",
+    "url": "https://careers.pypl.com/",
+    "status": 200,
+    "final_url": "https://careers.pypl.com/home/default.aspx",
+    "bytes": 88735
+  },
+  {
+    "name": "paypal-role",
+    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139494-1",
+    "status": 200,
+    "final_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139494-1",
+    "bytes": 27160
+  },
+  {
+    "name": "barclays-careers",
+    "url": "https://search.jobs.barclays/",
+    "status": 200,
+    "final_url": "https://search.jobs.barclays/",
+    "bytes": 68559
+  },
+  {
+    "name": "barclays-role",
+    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/DevOps-Engineer_JR-0000139344",
+    "status": 200,
+    "final_url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/DevOps-Engineer_JR-0000139344",
+    "bytes": 20377
+  },
+  {
+    "name": "barclays-api",
+    "url": "https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/job/DevOps-Engineer_JR-0000139344",
+    "status": 200,
+    "final_url": "https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/job/DevOps-Engineer_JR-0000139344",
+    "bytes": 9199
+  },
+  {
+    "name": "fidelity-careers",
+    "url": "https://jobs.fidelity.com/",
+    "status": 200,
+    "final_url": "https://jobs.fidelity.com/en/",
+    "bytes": 88156
+  },
+  {
+    "name": "fidelity-role",
+    "url": "https://jobs.fidelity.com/in/jobs/2134058/senior-manager-engineering-java-spring-microservices-cloud-platforms/",
+    "status": 200,
+    "final_url": "https://jobs.fidelity.com/in/jobs/2134058/senior-manager-engineering-java-spring-microservices-cloud-platforms/",
+    "bytes": 113512
+  },
+  {
+    "name": "linkedin-social",
+    "url": "https://linkedin.openinapp.co/f9dyq",
+    "status": 200,
+    "final_url": "https://linkedin.openinapp.co/f9dyq",
+    "bytes": 21730
+  },
+  {
+    "name": "instagram-social",
+    "url": "https://www.instagram.com/productwithsasi/",
+    "status": 200,
+    "final_url": "https://www.instagram.com/productwithsasi/",
+    "bytes": 740643
+  }
+]

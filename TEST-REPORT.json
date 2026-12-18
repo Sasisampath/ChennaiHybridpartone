@@ -1,0 +1,78 @@
+{
+  "testedAt": "2026-12-18",
+  "browser": "Chromium",
+  "viewports": {
+    "375": {
+      "height": 812,
+      "cards": 7,
+      "columns": 1,
+      "no_overflow": true,
+      "all_images_loaded": true,
+      "filters_and_empty_state": true,
+      "role_links_and_recruiter_maps_parameters": true,
+      "sticky_nav": true,
+      "console_errors": [],
+      "request_failures": []
+    },
+    "390": {
+      "height": 844,
+      "cards": 7,
+      "columns": 1,
+      "no_overflow": true,
+      "all_images_loaded": true,
+      "filters_and_empty_state": true,
+      "role_links_and_recruiter_maps_parameters": true,
+      "sticky_nav": true,
+      "console_errors": [],
+      "request_failures": []
+    },
+    "430": {
+      "height": 932,
+      "cards": 7,
+      "columns": 1,
+      "no_overflow": true,
+      "all_images_loaded": true,
+      "filters_and_empty_state": true,
+      "role_links_and_recruiter_maps_parameters": true,
+      "sticky_nav": true,
+      "console_errors": [],
+      "request_failures": []
+    },
+    "768": {
+      "height": 1024,
+      "cards": 7,
+      "columns": 2,
+      "no_overflow": true,
+      "all_images_loaded": true,
+      "filters_and_empty_state": true,
+      "role_links_and_recruiter_maps_parameters": true,
+      "sticky_nav": true,
+      "console_errors": [],
+      "request_failures": []
+    },
+    "1024": {
+      "height": 768,
+      "cards": 7,
+      "columns": 2,
+      "no_overflow": true,
+      "all_images_loaded": true,
+      "filters_and_empty_state": true,
+      "role_links_and_recruiter_maps_parameters": true,
+      "sticky_nav": true,
+      "console_errors": [],
+      "request_failures": []
+    },
+    "1440": {
+      "height": 1000,
+      "cards": 7,
+      "columns": 2,
+      "no_overflow": true,
+      "all_images_loaded": true,
+      "filters_and_empty_state": true,
+      "role_links_and_recruiter_maps_parameters": true,
+      "sticky_nav": true,
+      "console_errors": [],
+      "request_failures": []
+    }
+  }
+}

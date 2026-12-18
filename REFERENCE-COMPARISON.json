@@ -1,0 +1,68 @@
+{
+  "primary-390": {
+    "bodyBackground": "rgba(0, 0, 0, 0)",
+    "font": "Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+    "mainMaxWidth": "1000px",
+    "headerPosition": "sticky",
+    "heroRadius": "18px",
+    "cardRadius": "14px",
+    "applyColor": "rgb(24, 89, 220)",
+    "columns": "358px",
+    "avatar": "38px"
+  },
+  "latest-390": {
+    "bodyBackground": "rgba(0, 0, 0, 0)",
+    "font": "Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+    "mainMaxWidth": "1000px",
+    "headerPosition": "sticky",
+    "heroRadius": "18px",
+    "cardRadius": "14px",
+    "applyColor": "rgb(24, 89, 220)",
+    "columns": "358px",
+    "avatar": "38px"
+  },
+  "new-390": {
+    "bodyBackground": "rgba(0, 0, 0, 0)",
+    "font": "Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+    "mainMaxWidth": "1000px",
+    "headerPosition": "sticky",
+    "heroRadius": "18px",
+    "cardRadius": "14px",
+    "applyColor": "rgb(24, 89, 220)",
+    "columns": "358px",
+    "avatar": "38px"
+  },
+  "primary-1440": {
+    "bodyBackground": "rgba(0, 0, 0, 0)",
+    "font": "Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+    "mainMaxWidth": "1000px",
+    "headerPosition": "sticky",
+    "heroRadius": "18px",
+    "cardRadius": "14px",
+    "applyColor": "rgb(24, 89, 220)",
+    "columns": "469px 469px",
+    "avatar": "38px"
+  },
+  "latest-1440": {
+    "bodyBackground": "rgba(0, 0, 0, 0)",
+    "font": "Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+    "mainMaxWidth": "1000px",
+    "headerPosition": "sticky",
+    "heroRadius": "18px",
+    "cardRadius": "14px",
+    "applyColor": "rgb(24, 89, 220)",
+    "columns": "469px 469px",
+    "avatar": "38px"
+  },
+  "new-1440": {
+    "bodyBackground": "rgba(0, 0, 0, 0)",
+    "font": "Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+    "mainMaxWidth": "1000px",
+    "headerPosition": "sticky",
+    "heroRadius": "18px",
+    "cardRadius": "14px",
+    "applyColor": "rgb(24, 89, 220)",
+    "columns": "469px 469px",
+    "avatar": "38px"
+  }
+}

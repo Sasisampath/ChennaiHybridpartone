@@ -1,0 +1,438 @@
+{
+  "testedAt": "2026-12-18",
+  "method": "HTTP GET; no applications submitted; LinkedIn may require login; Maps results may require JS",
+  "links": [
+    {
+      "url": "https://www.instagram.com/productwithsasi/",
+      "category": "follow secondary",
+      "status": 200,
+      "resolvedUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fproductwithsasi%2F&is_from_rle",
+      "contentType": "text/html; charset=\"utf-8\"",
+      "bytes": 414153
+    },
+    {
+      "url": "https://linkedin.openinapp.co/f9dyq",
+      "category": "follow",
+      "status": 200,
+      "resolvedUrl": "https://linkedin.openinapp.co/f9dyq",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 21734
+    },
+    {
+      "url": "https://www.citigroup.com/",
+      "category": "company-name",
+      "status": 200,
+      "resolvedUrl": "https://www.citigroup.com/global",
+      "contentType": "text/html;charset=utf-8",
+      "bytes": 1810743
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Citicorp%20Services%20India%20Neville%20Tower%20Ramanujan%20IT%20City%20Taramani%20Chennai%20India",
+      "category": "maps",
+      "status": 200,
+      "resolvedUrl": "https://www.google.com/maps/search/?api=1&query=Citicorp%20Services%20India%20Neville%20Tower%20Ramanujan%20IT%20City%20Taramani%20Chennai%20India",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 236908
+    },
+    {
+      "url": "https://jobs.citi.com/job/chennai/senior-applications-developer-java-and-python/287/104712472096",
+      "category": "role-title",
+      "status": 200,
+      "resolvedUrl": "https://jobs.citi.com/job/chennai/senior-applications-developer-java-and-python/287/104712472096",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 60638
+    },
+    {
+      "url": "https://citi.wd5.myworkdayjobs.com/2/job/DLF-CYBERCITY-12B/Senior-Applications-Developer--Java-and-Python_261014453/apply",
+      "category": "role-apply",
+      "status": 200,
+      "resolvedUrl": "https://citi.wd5.myworkdayjobs.com/2/job/DLF-CYBERCITY-12B/Senior-Applications-Developer--Java-and-Python_261014453/apply",
+      "contentType": "text/html",
+      "bytes": 16158
+    },
+    {
+      "url": "https://jobs.citi.com/",
+      "category": "apply",
+      "status": 200,
+      "resolvedUrl": "https://jobs.citi.com/",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 40521
+    },
+    {
+      "url": "https://www.linkedin.com/search/results/people/?keywords=%22Citi%22%20AND%20%28%22talent%20acquisition%22%20OR%20%22HR%20recruiter%22%20OR%20%22technical%20recruiter%22%20OR%20recruiter%20OR%20%22human%20resources%22%29&geoUrn=%5B%22106888327%22%5D",
+      "category": "recruiter",
+      "status": 200,
+      "resolvedUrl": "https://www.linkedin.com/uas/login?session_redirect=%2Fsearch%2Fresults%2Fpeople%2F%3Fkeywords%3D%2522Citi%2522%2520AND%2520%2528%2522talent%2520acquisition%2522%2520OR%2520%2522HR%2520recruiter%2522%2520OR%2520%2522technical%2520recruiter%2522%2520OR%2520recruiter%2520OR%2520%2522human%2520resources%2522%2529%26geoUrn%3D%255B%2522106888327%2522%255D&skipRedirect=true",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 53128
+    },
+    {
+      "url": "https://www.knowyourgst.com/gst-number-search/citicorp-services-india-limited-33AADCC6705C1Z8/",
+      "category": "source-link",
+      "status": 200,
+      "resolvedUrl": "https://www.knowyourgst.com/gst-number-search/citicorp-services-india-limited-33AADCC6705C1Z8/",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 29986
+    },
+    {
+      "url": "https://pditechnologies.com/our-story/",
+      "category": "company-name",
+      "status": 200,
+      "resolvedUrl": "https://pditechnologies.com/our-story/",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 194622
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=PDI%20Software%20India%20LLP%20157%20GN%20Chetty%20Road%20T%20Nagar%20Chennai%20India",
+      "category": "maps",
+      "status": 200,
+      "resolvedUrl": "https://www.google.com/maps/search/?api=1&query=PDI%20Software%20India%20LLP%20157%20GN%20Chetty%20Road%20T%20Nagar%20Chennai%20India",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 236521
+    },
+    {
+      "url": "https://jobs.lever.co/pditechnologies/5803b1bb-43da-4816-84ae-3cdbce98f7ec",
+      "category": "role-title",
+      "status": 200,
+      "resolvedUrl": "https://jobs.lever.co/pditechnologies/5803b1bb-43da-4816-84ae-3cdbce98f7ec",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 727781
+    },
+    {
+      "url": "https://jobs.lever.co/pditechnologies/5803b1bb-43da-4816-84ae-3cdbce98f7ec/apply",
+      "category": "role-apply",
+      "status": 200,
+      "resolvedUrl": "https://jobs.lever.co/pditechnologies/5803b1bb-43da-4816-84ae-3cdbce98f7ec/apply",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 731386
+    },
+    {
+      "url": "https://jobs.lever.co/pditechnologies/248acada-78c7-4ec2-b802-5e66135a92bc",
+      "category": "role-title",
+      "status": 200,
+      "resolvedUrl": "https://jobs.lever.co/pditechnologies/248acada-78c7-4ec2-b802-5e66135a92bc",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 736364
+    },
+    {
+      "url": "https://jobs.lever.co/pditechnologies/248acada-78c7-4ec2-b802-5e66135a92bc/apply",
+      "category": "role-apply",
+      "status": 200,
+      "resolvedUrl": "https://jobs.lever.co/pditechnologies/248acada-78c7-4ec2-b802-5e66135a92bc/apply",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 730696
+    },
+    {
+      "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
+      "category": "role-title",
+      "status": 200,
+      "resolvedUrl": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 728759
+    },
+    {
+      "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f/apply",
+      "category": "role-apply",
+      "status": 200,
+      "resolvedUrl": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f/apply",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 730726
+    },
+    {
+      "url": "https://jobs.lever.co/pditechnologies/94f1a81f-c50e-4055-80a6-5767d6a303b7",
+      "category": "role-title",
+      "status": 200,
+      "resolvedUrl": "https://jobs.lever.co/pditechnologies/94f1a81f-c50e-4055-80a6-5767d6a303b7",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 727060
+    },
+    {
+      "url": "https://jobs.lever.co/pditechnologies/94f1a81f-c50e-4055-80a6-5767d6a303b7/apply",
+      "category": "role-apply",
+      "status": 200,
+      "resolvedUrl": "https://jobs.lever.co/pditechnologies/94f1a81f-c50e-4055-80a6-5767d6a303b7/apply",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 730710
+    },
+    {
+      "url": "https://jobs.lever.co/pditechnologies/f6fd4f88-eaea-4fba-a033-187ce2d529a3",
+      "category": "role-title",
+      "status": 200,
+      "resolvedUrl": "https://jobs.lever.co/pditechnologies/f6fd4f88-eaea-4fba-a033-187ce2d529a3",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 726279
+    },
+    {
+      "url": "https://jobs.lever.co/pditechnologies/f6fd4f88-eaea-4fba-a033-187ce2d529a3/apply",
+      "category": "role-apply",
+      "status": 200,
+      "resolvedUrl": "https://jobs.lever.co/pditechnologies/f6fd4f88-eaea-4fba-a033-187ce2d529a3/apply",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 730789
+    },
+    {
+      "url": "https://jobs.lever.co/pditechnologies/",
+      "category": "apply",
+      "status": 200,
+      "resolvedUrl": "https://jobs.lever.co/pditechnologies/",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 745402
+    },
+    {
+      "url": "https://www.linkedin.com/search/results/people/?keywords=%22PDI%20Technologies%22%20AND%20%28%22talent%20acquisition%22%20OR%20%22HR%20recruiter%22%20OR%20%22technical%20recruiter%22%20OR%20recruiter%20OR%20%22human%20resources%22%29&geoUrn=%5B%22106888327%22%5D",
+      "category": "recruiter",
+      "status": 200,
+      "resolvedUrl": "https://www.linkedin.com/uas/login?session_redirect=%2Fsearch%2Fresults%2Fpeople%2F%3Fkeywords%3D%2522PDI%2520Technologies%2522%2520AND%2520%2528%2522talent%2520acquisition%2522%2520OR%2520%2522HR%2520recruiter%2522%2520OR%2520%2522technical%2520recruiter%2522%2520OR%2520recruiter%2520OR%2520%2522human%2520resources%2522%2529%26geoUrn%3D%255B%2522106888327%2522%255D&skipRedirect=true",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 53202
+    },
+    {
+      "url": "https://pditechnologies.com/careers/",
+      "category": "source-link",
+      "status": 200,
+      "resolvedUrl": "https://pditechnologies.com/careers/",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 260925
+    },
+    {
+      "url": "https://www.five9.com/",
+      "category": "company-name",
+      "status": 200,
+      "resolvedUrl": "https://www.five9.com/",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 400095
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Five9%20DLF%20Downtown%20Block%201%20Taramani%20Chennai%20India",
+      "category": "maps",
+      "status": 200,
+      "resolvedUrl": "https://www.google.com/maps/search/?api=1&query=Five9%20DLF%20Downtown%20Block%201%20Taramani%20Chennai%20India",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 236721
+    },
+    {
+      "url": "https://www.five9.com/about/careers/job-detail?gh_jid=6291110004",
+      "category": "role-apply",
+      "status": 200,
+      "resolvedUrl": "https://www.five9.com/about/careers/job-detail?gh_jid=6291110004",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 283655
+    },
+    {
+      "url": "https://www.five9.com/about/careers",
+      "category": "apply",
+      "status": 200,
+      "resolvedUrl": "https://www.five9.com/company/careers",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 293231
+    },
+    {
+      "url": "https://www.linkedin.com/search/results/people/?keywords=%22Five9%22%20AND%20%28%22talent%20acquisition%22%20OR%20%22HR%20recruiter%22%20OR%20%22technical%20recruiter%22%20OR%20recruiter%20OR%20%22human%20resources%22%29&geoUrn=%5B%22106888327%22%5D",
+      "category": "recruiter",
+      "status": 200,
+      "resolvedUrl": "https://www.linkedin.com/uas/login?session_redirect=%2Fsearch%2Fresults%2Fpeople%2F%3Fkeywords%3D%2522Five9%2522%2520AND%2520%2528%2522talent%2520acquisition%2522%2520OR%2520%2522HR%2520recruiter%2522%2520OR%2520%2522technical%2520recruiter%2522%2520OR%2520recruiter%2520OR%2520%2522human%2520resources%2522%2529%26geoUrn%3D%255B%2522106888327%2522%255D&skipRedirect=true",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 53133
+    },
+    {
+      "url": "https://www.five9.com/about/contact",
+      "category": "source-link",
+      "status": 200,
+      "resolvedUrl": "https://www.five9.com/about/contact",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 310539
+    },
+    {
+      "url": "https://nielseniq.com/global/en/",
+      "category": "company-name",
+      "status": 200,
+      "resolvedUrl": "https://nielseniq.com/global/en/",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 439616
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=NielsenIQ%20RMZ%20One%20Paramount%20Porur%20Chennai%20India",
+      "category": "maps",
+      "status": 200,
+      "resolvedUrl": "https://www.google.com/maps/search/?api=1&query=NielsenIQ%20RMZ%20One%20Paramount%20Porur%20Chennai%20India",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 235845
+    },
+    {
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/0339a401-4766-4d37-b1c1-5a46513fe54a",
+      "category": "role-apply",
+      "status": 200,
+      "resolvedUrl": "https://jobs.smartrecruiters.com/NielsenIQ/0339a401-4766-4d37-b1c1-5a46513fe54a",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 118274
+    },
+    {
+      "url": "https://nielseniq.com/global/en/careers/",
+      "category": "apply",
+      "status": 200,
+      "resolvedUrl": "https://nielseniq.com/global/en/careers/",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 586704
+    },
+    {
+      "url": "https://www.linkedin.com/search/results/people/?keywords=%22NielsenIQ%22%20AND%20%28%22talent%20acquisition%22%20OR%20%22HR%20recruiter%22%20OR%20%22technical%20recruiter%22%20OR%20recruiter%20OR%20%22human%20resources%22%29&geoUrn=%5B%22106888327%22%5D",
+      "category": "recruiter",
+      "status": 200,
+      "resolvedUrl": "https://www.linkedin.com/uas/login?session_redirect=%2Fsearch%2Fresults%2Fpeople%2F%3Fkeywords%3D%2522NielsenIQ%2522%2520AND%2520%2528%2522talent%2520acquisition%2522%2520OR%2520%2522HR%2520recruiter%2522%2520OR%2520%2522technical%2520recruiter%2522%2520OR%2520recruiter%2520OR%2520%2522human%2520resources%2522%2529%26geoUrn%3D%255B%2522106888327%2522%255D&skipRedirect=true",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 53153
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/business/india-business/us-based-nielseniq-opens-its-largest-global-capability-centre-in-chennai/articleshow/90921098.cms",
+      "category": "source-link",
+      "status": 200,
+      "resolvedUrl": "https://timesofindia.indiatimes.com/business/india-business/us-based-nielseniq-opens-its-largest-global-capability-centre-in-chennai/articleshow/90921098.cms",
+      "contentType": "text/html",
+      "bytes": 458901
+    },
+    {
+      "url": "https://www.paypal.com/in/home",
+      "category": "company-name",
+      "status": 200,
+      "resolvedUrl": "https://www.paypal.com/in/home",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 334404
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=PayPal%20Block%20A%20Futura%20IT%20Park%20334%20OMR%20Sholinganallur%20Chennai%20India",
+      "category": "maps",
+      "status": 200,
+      "resolvedUrl": "https://www.google.com/maps/search/?api=1&query=PayPal%20Block%20A%20Futura%20IT%20Park%20334%20OMR%20Sholinganallur%20Chennai%20India",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 236294
+    },
+    {
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139494-1",
+      "category": "role-apply",
+      "status": 200,
+      "resolvedUrl": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139494-1",
+      "contentType": "text/html",
+      "bytes": 27160
+    },
+    {
+      "url": "https://careers.pypl.com/",
+      "category": "apply",
+      "status": 200,
+      "resolvedUrl": "https://careers.pypl.com/home/default.aspx",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 88735
+    },
+    {
+      "url": "https://www.linkedin.com/search/results/people/?keywords=%22PayPal%22%20AND%20%28%22talent%20acquisition%22%20OR%20%22HR%20recruiter%22%20OR%20%22technical%20recruiter%22%20OR%20recruiter%20OR%20%22human%20resources%22%29&geoUrn=%5B%22106888327%22%5D",
+      "category": "recruiter",
+      "status": 200,
+      "resolvedUrl": "https://www.linkedin.com/uas/login?session_redirect=%2Fsearch%2Fresults%2Fpeople%2F%3Fkeywords%3D%2522PayPal%2522%2520AND%2520%2528%2522talent%2520acquisition%2522%2520OR%2520%2522HR%2520recruiter%2522%2520OR%2520%2522technical%2520recruiter%2522%2520OR%2520recruiter%2520OR%2520%2522human%2520resources%2522%2529%26geoUrn%3D%255B%2522106888327%2522%255D&skipRedirect=true",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 53138
+    },
+    {
+      "url": "https://www.paypal.com/ie/legalhub/paypal/bcr",
+      "category": "source-link",
+      "status": 200,
+      "resolvedUrl": "https://www.paypal.com/ie/legalhub/paypal/bcr",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 1602258
+    },
+    {
+      "url": "https://home.barclays/",
+      "category": "company-name",
+      "status": 200,
+      "resolvedUrl": "https://home.barclays/",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 276630
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Barclays%20Global%20Service%20Centre%20DLF%20IT%20Park%20Manapakkam%20Chennai%20India",
+      "category": "maps",
+      "status": 200,
+      "resolvedUrl": "https://www.google.com/maps/search/?api=1&query=Barclays%20Global%20Service%20Centre%20DLF%20IT%20Park%20Manapakkam%20Chennai%20India",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 236388
+    },
+    {
+      "url": "https://search.jobs.barclays/job/chennai/devops-engineer/13015/104631700832",
+      "category": "source-link",
+      "status": 200,
+      "resolvedUrl": "https://search.jobs.barclays/job/chennai/devops-engineer/13015/104631700832",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 583471
+    },
+    {
+      "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/DevOps-Engineer_JR-0000139344",
+      "category": "role-apply",
+      "status": 200,
+      "resolvedUrl": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/DevOps-Engineer_JR-0000139344",
+      "contentType": "text/html",
+      "bytes": 20377
+    },
+    {
+      "url": "https://search.jobs.barclays/",
+      "category": "apply",
+      "status": 200,
+      "resolvedUrl": "https://search.jobs.barclays/",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 68559
+    },
+    {
+      "url": "https://www.linkedin.com/search/results/people/?keywords=%22Barclays%22%20AND%20%28%22talent%20acquisition%22%20OR%20%22HR%20recruiter%22%20OR%20%22technical%20recruiter%22%20OR%20recruiter%20OR%20%22human%20resources%22%29&geoUrn=%5B%22106888327%22%5D",
+      "category": "recruiter",
+      "status": 200,
+      "resolvedUrl": "https://www.linkedin.com/uas/login?session_redirect=%2Fsearch%2Fresults%2Fpeople%2F%3Fkeywords%3D%2522Barclays%2522%2520AND%2520%2528%2522talent%2520acquisition%2522%2520OR%2520%2522HR%2520recruiter%2522%2520OR%2520%2522technical%2520recruiter%2522%2520OR%2520recruiter%2520OR%2520%2522human%2520resources%2522%2529%26geoUrn%3D%255B%2522106888327%2522%255D&skipRedirect=true",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 53148
+    },
+    {
+      "url": "https://about.fidelity.com/",
+      "category": "company-name",
+      "status": 200,
+      "resolvedUrl": "https://about.fidelity.com/",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 1365823
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Fidelity%20Business%20Services%20Neville%20Tower%20Ramanujan%20IT%20City%20Taramani%20Chennai%20India",
+      "category": "maps",
+      "status": 200,
+      "resolvedUrl": "https://www.google.com/maps/search/?api=1&query=Fidelity%20Business%20Services%20Neville%20Tower%20Ramanujan%20IT%20City%20Taramani%20Chennai%20India",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 237174
+    },
+    {
+      "url": "https://jobs.fidelity.com/in/jobs/2134058/senior-manager-engineering-java-spring-microservices-cloud-platforms/",
+      "category": "role-apply",
+      "status": 200,
+      "resolvedUrl": "https://jobs.fidelity.com/in/jobs/2134058/senior-manager-engineering-java-spring-microservices-cloud-platforms/",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 113512
+    },
+    {
+      "url": "https://jobs.fidelity.com/in/",
+      "category": "apply",
+      "status": 200,
+      "resolvedUrl": "https://jobs.fidelity.com/in/",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 70867
+    },
+    {
+      "url": "https://www.linkedin.com/search/results/people/?keywords=%22Fidelity%20Investments%22%20AND%20%28%22talent%20acquisition%22%20OR%20%22HR%20recruiter%22%20OR%20%22technical%20recruiter%22%20OR%20recruiter%20OR%20%22human%20resources%22%29&geoUrn=%5B%22106888327%22%5D",
+      "category": "recruiter",
+      "status": 200,
+      "resolvedUrl": "https://www.linkedin.com/uas/login?session_redirect=%2Fsearch%2Fresults%2Fpeople%2F%3Fkeywords%3D%2522Fidelity%2520Investments%2522%2520AND%2520%2528%2522talent%2520acquisition%2522%2520OR%2520%2522HR%2520recruiter%2522%2520OR%2520%2522technical%2520recruiter%2522%2520OR%2520recruiter%2520OR%2520%2522human%2520resources%2522%2529%26geoUrn%3D%255B%2522106888327%2522%255D&skipRedirect=true",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 53222
+    },
+    {
+      "url": "https://jobs.fidelity.com/in/locations/chennai-india/",
+      "category": "source-link",
+      "status": 200,
+      "resolvedUrl": "https://jobs.fidelity.com/in/locations/chennai-india/",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 64170
+    }
+  ]
+}

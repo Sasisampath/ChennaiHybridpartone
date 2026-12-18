@@ -1,0 +1,264 @@
+{
+  "verifiedAt": "2026-12-18",
+  "companies": [
+    {
+      "name": "Citi",
+      "industry": "Banking & Technology",
+      "location": "Taramani",
+      "logo": "citi.webp",
+      "logoSource": "https://www.citigroup.com/rcs/citigpa/storage/public/citi-logo-rgb.jpg",
+      "website": "https://www.citigroup.com/",
+      "careers": "https://jobs.citi.com/",
+      "description": "Global banking and financial services firm building technology for payments, risk, trading and enterprise banking operations.",
+      "office": "4th floor, Neville Block, Ramanujan IT City (TRIL Infopark SEZ), Rajiv Gandhi Salai, Taramani, Chennai 600113.",
+      "officeNote": "Government SEZ listing and GST-address directory document this campus; selected role’s specific campus is not established.",
+      "officeSources": [
+        "https://www.knowyourgst.com/gst-number-search/citicorp-services-india-limited-33AADCC6705C1Z8/",
+        "https://mepz.gov.in/PDFs/List%20of%20SEZ%20Units-9.6.2021.pdf#page=12",
+        "https://www.mepz.gov.in/Notification/EPCES_Election_2025.pdf#page=11"
+      ],
+      "mapQuery": "Citicorp Services India Neville Tower Ramanujan IT City Taramani Chennai India",
+      "jobs": [
+        {
+          "title": "Senior Applications Developer, Java and Python",
+          "experience": "5–8 years",
+          "location": "Chennai",
+          "hybrid": true,
+          "workModel": "3 office days / 2 remote days",
+          "url": "https://jobs.citi.com/job/chennai/senior-applications-developer-java-and-python/287/104712472096",
+          "applyUrl": "https://citi.wd5.myworkdayjobs.com/2/job/DLF-CYBERCITY-12B/Senior-Applications-Developer--Java-and-Python_261014453/apply",
+          "evidence": "https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/job/DLF-CYBERCITY-12B/Senior-Applications-Developer--Java-and-Python_261014453",
+          "note": "Official requisition 261014453, posted 17 Dec; Workday confirms canApply and posted. ATS campus code DLF CYBERCITY 12B differs from Taramani address, so do not assume the office assigned to this role."
+        }
+      ]
+    },
+    {
+      "name": "PDI Technologies",
+      "industry": "Enterprise Software",
+      "location": "T. Nagar",
+      "logo": "pdi.svg",
+      "logoSource": "https://pditechnologies.com/wp-content/uploads/2022/06/PDI_Logo.svg",
+      "website": "https://pditechnologies.com/our-story/",
+      "careers": "https://jobs.lever.co/pditechnologies/",
+      "description": "Builds cloud-based enterprise software for convenience retail, fuel distribution, loyalty, logistics and business operations.",
+      "office": "2nd floor, New No. 157 (Old No. 71), G. N. Chetty Road, T. Nagar, Chennai.",
+      "officeNote": "Employer LinkedIn and company registry agree on street number; postal code differs (600086 vs 600017). IT park not confirmed.",
+      "officeSources": [
+        "https://pditechnologies.com/careers/",
+        "https://www.linkedin.com/company/pdi-technologies/",
+        "https://www.zaubacorp.com/company-by-address/157--G-N-CHETTY-ROAD-T-NAGAR-----CHENNAI--TAMIL-NADU--INDIA---600017"
+      ],
+      "mapQuery": "PDI Software India LLP 157 GN Chetty Road T Nagar Chennai India",
+      "jobs": [
+        {
+          "title": "Software Engineer II (AI-First Engineer)",
+          "experience": "4+ years",
+          "location": "Chennai / Hyderabad",
+          "hybrid": true,
+          "workModel": "Hybrid; office cadence not stated",
+          "url": "https://jobs.lever.co/pditechnologies/5803b1bb-43da-4816-84ae-3cdbce98f7ec",
+          "applyUrl": "https://jobs.lever.co/pditechnologies/5803b1bb-43da-4816-84ae-3cdbce98f7ec/apply",
+          "evidence": "https://api.lever.co/v0/postings/pditechnologies?mode=json",
+          "note": "Live employer Lever API lists hybrid and Chennai as an option."
+        },
+        {
+          "title": "Data Engineer IV",
+          "experience": "8+ years",
+          "location": "Chennai",
+          "hybrid": true,
+          "workModel": "Hybrid; office cadence not stated",
+          "url": "https://jobs.lever.co/pditechnologies/248acada-78c7-4ec2-b802-5e66135a92bc",
+          "applyUrl": "https://jobs.lever.co/pditechnologies/248acada-78c7-4ec2-b802-5e66135a92bc/apply",
+          "evidence": "https://api.lever.co/v0/postings/pditechnologies?mode=json",
+          "note": "Live employer Lever API lists hybrid."
+        },
+        {
+          "title": "Test Automation Engineer",
+          "experience": "4–6 years or equivalent",
+          "location": "Chennai",
+          "hybrid": true,
+          "workModel": "Hybrid; office cadence not stated",
+          "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
+          "applyUrl": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f/apply",
+          "evidence": "https://api.lever.co/v0/postings/pditechnologies?mode=json",
+          "note": "Live employer Lever API lists hybrid."
+        },
+        {
+          "title": "Software Engineer II",
+          "experience": "4–6 years or equivalent",
+          "location": "Chennai",
+          "hybrid": true,
+          "workModel": "Hybrid; office cadence not stated",
+          "url": "https://jobs.lever.co/pditechnologies/94f1a81f-c50e-4055-80a6-5767d6a303b7",
+          "applyUrl": "https://jobs.lever.co/pditechnologies/94f1a81f-c50e-4055-80a6-5767d6a303b7/apply",
+          "evidence": "https://api.lever.co/v0/postings/pditechnologies?mode=json",
+          "note": "Live employer Lever API lists hybrid. This JD combines test automation and business systems requirements; read the full JD."
+        },
+        {
+          "title": "Business Systems Developer II",
+          "experience": "4–6 years",
+          "location": "Chennai / Bengaluru / Hyderabad",
+          "hybrid": true,
+          "workModel": "Hybrid; office cadence not stated",
+          "url": "https://jobs.lever.co/pditechnologies/f6fd4f88-eaea-4fba-a033-187ce2d529a3",
+          "applyUrl": "https://jobs.lever.co/pditechnologies/f6fd4f88-eaea-4fba-a033-187ce2d529a3/apply",
+          "evidence": "https://api.lever.co/v0/postings/pditechnologies?mode=json",
+          "note": "Live employer Lever API lists hybrid and Chennai as an option."
+        }
+      ]
+    },
+    {
+      "name": "Five9",
+      "industry": "Cloud & AI",
+      "location": "Taramani",
+      "logo": "five9.svg",
+      "logoSource": "https://www.five9.com/sites/default/files/2025-02/five9-logo.svg",
+      "website": "https://www.five9.com/",
+      "careers": "https://www.five9.com/about/careers",
+      "description": "AI-powered cloud contact centre software helping enterprises manage customer interactions, communication and automation.",
+      "office": "6th floor, Block 1 DT, DLF Downtown, Taramani, Chennai, Tamil Nadu.",
+      "officeNote": "Listed on Five9’s official contact page.",
+      "officeSources": [
+        "https://www.five9.com/about/contact"
+      ],
+      "mapQuery": "Five9 DLF Downtown Block 1 Taramani Chennai India",
+      "jobs": [
+        {
+          "title": "Senior CPQ Developer",
+          "experience": "7+ years; Salesforce 5+ years",
+          "location": "Chennai (posting location)",
+          "hybrid": true,
+          "workModel": "3 days per week in office",
+          "url": "https://www.five9.com/about/careers/job-detail?gh_jid=6291110004",
+          "applyUrl": "https://www.five9.com/about/careers/job-detail?gh_jid=6291110004",
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/five9/jobs/6291110004",
+          "note": "Employer's Greenhouse API identifies India, Chennai (Hybrid); the job description explicitly specifies three in-office days."
+        }
+      ]
+    },
+    {
+      "name": "NielsenIQ",
+      "industry": "Data & Analytics",
+      "location": "Porur",
+      "logo": "niq.svg",
+      "logoSource": "https://nielseniq.com/global/en/",
+      "website": "https://nielseniq.com/global/en/",
+      "careers": "https://nielseniq.com/global/en/careers/",
+      "description": "Consumer intelligence and analytics company engineering platforms for retail measurement, data processing and business insights.",
+      "office": "5th and 6th floors, Campus 30, RMZ One Paramount, 110 Mount Poonamallee Road, Porur, Chennai 600116.",
+      "officeNote": "IT park corroborated by press coverage and GST-address listings; current posting confirms the road.",
+      "officeSources": [
+        "https://timesofindia.indiatimes.com/business/india-business/us-based-nielseniq-opens-its-largest-global-capability-centre-in-chennai/articleshow/90921098.cms",
+        "https://fnshiftsolutions.com/gstin-search/nielseniq-india-private-limited-33aaacm9279l3zx",
+        "https://jobs.smartrecruiters.com/NielsenIQ/0339a401-4766-4d37-b1c1-5a46513fe54a"
+      ],
+      "mapQuery": "NielsenIQ RMZ One Paramount Porur Chennai India",
+      "jobs": [
+        {
+          "title": "Software Engineer (Core Python, PLSQL)",
+          "experience": "1–3 years in Python",
+          "location": "Chennai",
+          "hybrid": false,
+          "workModel": "Work Model Not Confirmed",
+          "url": "https://jobs.smartrecruiters.com/NielsenIQ/0339a401-4766-4d37-b1c1-5a46513fe54a",
+          "applyUrl": "https://jobs.smartrecruiters.com/NielsenIQ/0339a401-4766-4d37-b1c1-5a46513fe54a",
+          "evidence": "https://jobs.smartrecruiters.com/NielsenIQ/0339a401-4766-4d37-b1c1-5a46513fe54a",
+          "note": "Live SmartRecruiters posting with application CTA. Flexible working environment is a benefit, not explicit role eligibility."
+        }
+      ]
+    },
+    {
+      "name": "PayPal",
+      "industry": "Fintech",
+      "location": "Sholinganallur",
+      "logo": "paypal.png",
+      "logoSource": "https://www.paypalobjects.com/marketing/web/icons/monogram/pp258.png",
+      "website": "https://www.paypal.com/in/home",
+      "careers": "https://careers.pypl.com/",
+      "description": "Global digital payments platform engineering secure checkout, merchant tools, mobile payments and financial services technology.",
+      "office": "Block A, Futura IT Park, 334 Old Mahabalipuram Road, Sholinganallur, Chennai 600119.",
+      "officeNote": "Official PayPal corporate rules list this office; India careers confirms Chennai development centre.",
+      "officeSources": [
+        "https://www.paypal.com/ie/legalhub/paypal/bcr",
+        "https://careers.pypl.com/locations/india/"
+      ],
+      "mapQuery": "PayPal Block A Futura IT Park 334 OMR Sholinganallur Chennai India",
+      "jobs": [
+        {
+          "title": "Software Engineer, iOS",
+          "experience": "1–3 years in iOS development",
+          "location": "Chennai / Bengaluru",
+          "hybrid": false,
+          "workModel": "Work Model Not Confirmed",
+          "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139494-1",
+          "applyUrl": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139494-1",
+          "evidence": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139494-1",
+          "note": "Workday canApply and posted true; Chennai is an additional location. The posting describes 3 office days for most employees, not confirmed for this specific role."
+        }
+      ]
+    },
+    {
+      "name": "Barclays",
+      "industry": "Banking & Technology",
+      "location": "Manapakkam",
+      "logo": "barclays.svg",
+      "logoSource": "https://tbcdn.talentbrew.com/company/13015/v1_0/img/logo/logo--mobile.svg",
+      "website": "https://home.barclays/",
+      "careers": "https://search.jobs.barclays/",
+      "description": "International bank with technology and operations teams building digital banking, infrastructure and enterprise financial platforms.",
+      "office": "DLF IT Park (DLF Cybercity), 1/124 Shivaji Gardens, Mount Poonamallee Road, Manapakkam, Chennai 600089.",
+      "officeNote": "Government SEZ list and official vacancy confirm DLF campus.",
+      "officeSources": [
+        "https://search.jobs.barclays/job/chennai/devops-engineer/13015/104631700832",
+        "https://www.mepz.gov.in/Notification/EPCES_Election_2025.pdf#page=9"
+      ],
+      "mapQuery": "Barclays Global Service Centre DLF IT Park Manapakkam Chennai India",
+      "jobs": [
+        {
+          "title": "DevOps Engineer",
+          "experience": "Years not specified",
+          "location": "Chennai / Pune",
+          "hybrid": false,
+          "workModel": "Work Model Not Confirmed",
+          "url": "https://search.jobs.barclays/job/chennai/devops-engineer/13015/104631700832",
+          "applyUrl": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/DevOps-Engineer_JR-0000139344",
+          "evidence": "https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/job/DevOps-Engineer_JR-0000139344",
+          "note": "Workday canApply and posted true, deadline 25 Dec 2026. General anchor-day policy instructs applicants to confirm the working pattern with hiring manager. AWS, Terraform, Chef and CI/CD experience requested."
+        }
+      ]
+    },
+    {
+      "name": "Fidelity Investments",
+      "industry": "Financial Technology",
+      "location": "Taramani",
+      "logo": "fidelity.svg",
+      "logoSource": "https://jobs.fidelity.com/images/Fidelity-India-Logo.svg",
+      "logoBackground": "#154734",
+      "website": "https://about.fidelity.com/",
+      "careers": "https://jobs.fidelity.com/in/",
+      "description": "Financial services company developing investment, retirement, wealth management and enterprise technology through its India capability centre.",
+      "office": "8th and 9th floors, Neville Tower, Ramanujan IT City, Rajiv Gandhi Salai (OMR), Taramani, Chennai.",
+      "officeNote": "SEZ filing identifies Taramani campus (Cambridge Tower space proposed for surrender); sampled role specifies DLF campus. Verify current team location.",
+      "officeSources": [
+        "https://jobs.fidelity.com/in/locations/chennai-india/",
+        "https://mepz.gov.in/UacMinutes/2_UAC_Agenda_24.04.2024.pdf#page=32",
+        "https://mepz.gov.in/UacMinutes/2_UAC_Agenda_24.04.2024.pdf#page=33",
+        "https://mepz.gov.in/wp-content/uploads/2025/02/2_UAC_Agenda_24.04.2024.pdf#page=32"
+      ],
+      "mapQuery": "Fidelity Business Services Neville Tower Ramanujan IT City Taramani Chennai India",
+      "jobs": [
+        {
+          "title": "Senior Manager, Engineering – Java, Spring, Microservices & Cloud Platforms",
+          "experience": "15+ years; 2+ years people management",
+          "location": "Chennai (DLF Campus)",
+          "hybrid": false,
+          "workModel": "On-site (most days, 75–100%)",
+          "url": "https://jobs.fidelity.com/in/jobs/2134058/senior-manager-engineering-java-spring-microservices-cloud-platforms/",
+          "applyUrl": "https://jobs.fidelity.com/in/jobs/2134058/senior-manager-engineering-java-spring-microservices-cloud-platforms/",
+          "evidence": "https://jobs.fidelity.com/in/jobs/2134058/senior-manager-engineering-java-spring-microservices-cloud-platforms/",
+          "note": "Official role page explicitly classified Onsite, with most days in office. No hybrid eligibility claimed."
+        }
+      ]
+    }
+  ]
+}
